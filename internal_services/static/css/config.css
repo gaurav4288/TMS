@@ -1,0 +1,30 @@
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.form-container label {
+    width: 150px;
+    margin-right: 10px;
+}
+
+.form-container select {
+    flex: 1;
+    max-width: 300px;
+    margin-right: 30px;
+}
+
+.form-container button {
+    max-width: 150px;
+}
+
+.custom-container {
+    width: 97vw;
+    margin: auto;
+}
+
+#revertDiv {
+    justify-content: flex-end;
+}

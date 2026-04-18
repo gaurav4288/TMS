@@ -1,0 +1,80 @@
+.react-calendar-timeline .rct-scroll {
+    overflow-x: hidden !important;
+    z-index: 0;
+    background: white;
+}
+
+.react-calendar-timeline .rct-horizontal-lines .rct-hl-even {
+    background: white !important;
+}
+.react-calendar-timeline .rct-horizontal-lines .rct-hl-odd {
+    background: white !important;
+}
+
+.react-calendar-timeline .rct-horizontal-lines .row-re {
+    background-color: #73b4ea66 !important;
+}
+.react-calendar-timeline .rct-horizontal-lines .row-10 {
+    background-color: #73b4ea66 !important;
+}
+
+input[type='radio'] + label span {
+    transition:
+        background 0.2s,
+        transform 0.2s;
+}
+
+input[type='radio'] + label span:hover {
+    transform: scale(1.2);
+}
+
+input[type='radio']:checked + label span {
+    box-shadow: 0px 0px 0px 2px white inset;
+}
+.lable-green input[type='radio']:checked + label span {
+    background-color: #1f9d55;
+}
+.lable-blue input[type='radio']:checked + label span {
+    background-color: #005dff;
+}
+.lable-red input[type='radio']:checked + label span {
+    background-color: #ff0000;
+}
+
+.react-calendar-timeline .rct-header-root {
+    background: rgb(0 0 255 / 73%) !important;
+}
+
+.react-calendar-timeline .rct-header-root .ec {
+    background: rgba(255, 166, 0, 0.73) !important;
+}
+
+.react-calendar-timeline .rct-dateHeader {
+    background-color: rgb(52 82 249 / 0%) !important;
+    color: white !important;
+}
+
+.react-calendar-timeline .rct-header-root .rct-calendar-header div {
+    height: 50px !important;
+}
+.react-calendar-timeline .rct-sidebar {
+    background: rgb(0 0 255 / 73%) !important;
+    color: white !important;
+    text-align: center;
+}
+
+/* .react-calendar-timeline .rct-item {
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+  background: rgb(33, 70, 243);
+  border: 1px solid rgb(26, 111, 179);
+  z-index: 80;
+  position: absolute;
+  box-sizing: border-box;
+  left: 1434.82px;
+  top: 206.25px;
+  width: 1701.18px;
+  height: 37.5px;
+  line-height: 37.5px;
+} */

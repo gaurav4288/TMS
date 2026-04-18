@@ -1,0 +1,50 @@
+Django
+djangorestframework
+psycopg2-binary
+django-environ
+django-crontab
+django-cors-headers
+django-filter
+
+
+# Core LLM framework
+langchain
+langchain-core
+langchain-community
+# Ollama Python client
+ollama
+langchain-ollama
+# Groq API client (alternative LLM provider)
+groq
+
+# # HTTP & scraping
+# requests
+# beautifulsoup4
+# lxml
+
+# Utilities
+python-dotenv
+pydantic
+tqdm
+msal
+whitenoise
+
+# Data handling
+numpy
+pandas
+
+# PDF Processing
+pdfplumber
+pypdf
+PyMuPDF
+python-docx
+Pillow
+pytesseract
+opencv-python-headless
+
+# Docling (document parsing)
+docling
+
+# Security & Encryption
+django-cryptography
+cryptography

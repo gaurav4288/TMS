@@ -1,0 +1,1 @@
+LOCAL_ENVIORNMENT_NAME = 'local'

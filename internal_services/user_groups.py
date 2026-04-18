@@ -1,0 +1,7 @@
+GROUP_RAW_FILES_ADMIN = 'raw_files_upload_admin'
+GROUP_ENGINEER = 'engineer'
+GROUP_DATA_TEAM = 'DataTeam'
+GROUP_TESTING_TEAM_CELL_TEST = 'testing_team_cell_test'
+GROUP_SLOT_SHEET_MASTER_ADMIN = 'slotsheet_master_admin'
+GROUP_DEV_ADMIN = 'dev_admin'
+GROUP_RECOVERY = 'recovery'

@@ -1,0 +1,58 @@
+{% load static %}
+<html>
+    <head>
+        <link
+            rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+        />
+
+        <link rel="stylesheet" href="{% static 'css/base.css' %}" />
+    </head>
+    <body>
+        <nav class="navbar navbar-background nav-flex">
+            <div>
+                <a href="/internal_services/" class="navbar-brand">
+                    <img src="{% static 'Chakrlogo.png' %}" alt="Logo" />
+                </a>
+            </div>
+            <div class="navbar-section navbar-mid"></div>
+            <div class="dropdown">
+                <div
+                    class="dropdown-toggle profile-flex"
+                    type="button"
+                    id="profileDropdown"
+                    data-toggle="dropdown"
+                    aria-haspopup="true"
+                    aria-expanded="false"
+                >
+                    <img
+                        src="{{ user.profile.avatar.url }}"
+                        alt="Profile"
+                        class="rounded-circle"
+                        style="height: 40px; width: auto"
+                    />
+                    <div>{{user.username}}</div>
+                </div>
+                <div class="dropdown-menu" aria-labelledby="profileDropdown">
+                    <a
+                        href="/chakr_app/profile/"
+                        class="dropdown-item"
+                        target="_blank"
+                        >View Profile</a
+                    >
+                    <a
+                        href="/accounts/password_change/"
+                        class="dropdown-item"
+                        target="_blank"
+                        >Change Password</a
+                    >
+                    <a href="/chakr_app/logout_view/" class="dropdown-item"
+                        >Logout</a
+                    >
+                </div>
+            </div>
+        </nav>
+
+        {% block content %} {% endblock %}
+    </body>
+</html>

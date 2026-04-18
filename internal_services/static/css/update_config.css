@@ -1,0 +1,38 @@
+.json-view {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+.json-field {
+    width: 100%;
+    min-height: 200px;
+    border: 1px solid #ccc;
+    padding: 5px;
+    font-family: monospace;
+    white-space: pre-wrap;
+}
+
+textarea {
+    resize: auto !important;
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.form-container label {
+    width: 100px;
+    margin-right: 10px;
+}
+
+.form-container select {
+    flex: 1;
+    max-width: 200px;
+    margin-right: 30px;
+}
+
+.form-container button {
+    max-width: 100px;
+}

@@ -1,0 +1,85 @@
+.logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.logo img {
+    width: 80px;
+    height: 80px;
+    margin-right: 10px;
+}
+
+.logo h1 {
+    font-family: monospace;
+    margin: 15px auto;
+    color: #d8dbff;
+    font-size: 40px;
+    -webkit-text-stroke: 1px #23430c;
+    border-bottom: thick double #370ffd;
+    text-shadow: -1px 1px 2px #370ffd, 1px 1px 2px #370ffd, 1px -1px 0 #370ffd,
+        -1px -1px 0 #370ffd;
+}
+.navbar-background {
+    background: linear-gradient(to right, #ddd6fe, #c7d2fe);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    z-index: 1030;
+}
+
+.navbar-brand img {
+    height: 56px;
+    width: auto;
+}
+
+.navbar-section a {
+    color: #000;
+    transition: color 0.3s;
+}
+
+.navbar-section a:hover {
+    color: rgb(29 78 216);
+}
+
+.nav-flex {
+    width: 100%;
+    display: flex;
+    justify-content: space-around !important;
+    align-items: center;
+}
+
+.navbar-mid {
+    display: flex;
+    justify-content: center;
+}
+.nav-padding {
+    padding: 0.5rem 1rem !important;
+}
+
+.dropdown-menu {
+    background-color: #000;
+    border: none;
+}
+
+.dropdown-item {
+    color: #ccc;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.profile-flex {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.dropdown-item:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.dropdown-toggle::after {
+    display: none;
+}
